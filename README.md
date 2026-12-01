@@ -24,8 +24,7 @@ This is the CLD 375 (Cloud Machine Learning Foundation and Data Engineering) fin
 11. [Testing with Postman](#testing-with-postman)
 12. [Troubleshooting](#troubleshooting)
 13. [Known limitations](#known-limitations)
-14. [Team](#team)
-15. [AI usage](#ai-usage)
+14. [AI usage](#ai-usage)
 
 ## Results
 
@@ -254,13 +253,6 @@ These are known shortcuts, each with what the stronger version would be. Report 
 | Plain HTTP, no authentication | HTTPS (for example Nginx with a certificate) and an API key |
 | Postman is the only client | A small web form for campaign staff |
 | No monitoring | Log predictions, compare them with real outcomes, retrain when the model drifts |
-
-## Team
-
-| Member | Role | Work |
-| --- | --- | --- |
-| LOEUNG Soxavin | Machine learning | Notebook (cleaning, feature selection, 7 models, stacking, evaluation), `bankml/`, the model service, its tests and the parity test, the EC2 deploy script, report sections 1 to 7, 11 and 12 |
-| PONLORK Ponita | Cloud | Backend API and its tests, both Docker images, `docker-compose.yml`, the EC2 deployment, the Postman collection, report sections 8 to 10 |
 
 ## AI usage
 
