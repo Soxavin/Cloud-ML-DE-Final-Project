@@ -20,3 +20,6 @@ venv/
 
 # Dataset (downloaded by the notebook, not committed)
 data/
+
+# Claude Code local settings
+.claude/
